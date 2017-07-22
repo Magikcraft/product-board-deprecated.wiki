@@ -5,7 +5,7 @@ Create a package using `npm init`.
 To use the Magikcraft Intellisense:
 
 * Use Visual Studio Code
-* Make a new repo with a README and clone it locally
+* Make a new repo with a README and clone it locally - if you are making a minigame, call it `magikcraft-minigame-${name}`. If it's a spell package, call it what you like - but you'll get more discovery if you put `magikcraft` in the name somewhere.
 * Do: `npm init`
 * Do: `yarn install --dev magikcraft.io typescript@2.4 ts-jest jest husky`
 * Do: `tsc --init`
